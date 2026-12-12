@@ -1,22 +1,33 @@
-# flutter_body_health_calculator_app
+# โปรเจ็กต์ flutter_body_health_calculator_app 🏋️💪
+# คำนวณค่า BMI และ BMR
 
-แอป Flutter สำหรับคำนวณดัชนีมวลกาย (BMI) พร้อมแปลผล และคำนวณอัตราการเผาผลาญพลังงานพื้นฐาน (BMR) เป็นกิโลแคลอรีต่อวัน
+แอปพลิเคชัน คำนวณค่า **BMI** พร้อมแปรผล และคำนวณค่า **BMR**
 
-เมื่อเปิดแอป หน้าเริ่มต้นจะแสดง 3 วินาที จากนั้นเลือก BMI หรือ BMR ได้จากแถบด้านล่าง
+พัฒนาโดยใช้ Flutter / Dart
 
-เปิดแอปด้วย `flutter run`
+## Features
+- 📲 หน้า SplashScreen
+- 🏋️‍♂️ หน้า คำนวณ BMI พร้อมแปลผล
+- 💪 หน้า คำนวณ BMR
 
-## ภาพตัวอย่างจากโปรเจกต์ของอาจารย์
+## Screenshots
 
 
 <kbd>
-   <img width="300" alt="localhost_54500_(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/78503df3-b41e-4f53-aba0-fe6aa9b43a0f" />
+   <img width="300" alt="localhost_7777_(iPhone 15 Pro Max)" src="https://github.com/user-attachments/assets/bbd9bf29-d10b-4cbc-bbc6-24ae24cae4f8" />
 </kbd>
 &nbsp; &nbsp; &nbsp; &nbsp;
-<kbd><img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/87f8ae19-1b5a-4aaf-ad4f-79356a1c4d09" /></kbd>
+<kbd>
+   <img width="300" alt="localhost_7777_(iPhone 15 Pro Max) (1)" src="https://github.com/user-attachments/assets/1e3356f6-82c7-4963-8b80-c4fcad7c603f" />
+</kbd>
 
 <br><br>
 
-<kbd><img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (2)" src="https://github.com/user-attachments/assets/666f5400-4e2b-4760-ba29-39748e2e51ca" /></kbd>
+<kbd>
+   <img width="300" alt="localhost_7777_(iPhone 15 Pro Max) (2)" src="https://github.com/user-attachments/assets/718a6f40-8873-4df8-ae73-6e8132b994da" />
+
+</kbd>
 &nbsp; &nbsp; &nbsp; &nbsp;
-<kbd><img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (3)" src="https://github.com/user-attachments/assets/171beab3-d996-4f71-94a0-d130ee50a75a" /></kbd>
+<kbd>
+   <img width="300" alt="localhost_7777_(iPhone 15 Pro Max) (3)" src="https://github.com/user-attachments/assets/3d5655bf-a5ba-413d-b2d7-259b5207582b" />
+</kbd>
